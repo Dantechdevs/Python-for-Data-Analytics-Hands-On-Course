@@ -18,11 +18,11 @@ monthly["growth_pct"] = monthly["revenue"].pct_change().mul(100).round(1)
 pivot = df.pivot_table(index="branch", columns="category", values="revenue", aggfunc="sum", fill_value=0).round(0)
 
 with pd.ExcelWriter("outputs/sales_report.xlsx") as xw:
-    summary.to_excel(xw, "Summary", index=False)
-    by_branch.to_excel(xw, "By Branch")
-    by_product.to_excel(xw, "By Product")
-    monthly.to_excel(xw, "Monthly")
-    pivot.to_excel(xw, "Branch x Category")
+    summary.to_excel(xw, sheet_name="Summary", index=False)
+    by_branch.to_excel(xw, sheet_name="By Branch")
+    by_product.to_excel(xw, sheet_name="By Product")
+    monthly.to_excel(xw, sheet_name="Monthly")
+    pivot.to_excel(xw, sheet_name="Branch x Category")
 
 print(summary.to_string(index=False))
 print("\nSaved outputs/sales_report.xlsx")
