@@ -81,7 +81,7 @@ The data is simulated with random values, so month-to-month swings and "weakest 
 
 {chr(10).join(imgs)}
 
-## Run it yourself
+## Case study\n\nSee [Auditing a live polling platform](docs/case_study_polling_audit.md).\n\n## Run it yourself
 
 ```bash
 python -m venv .venv

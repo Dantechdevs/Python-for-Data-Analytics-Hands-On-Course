@@ -47,6 +47,10 @@ The data is simulated with random values, so month-to-month swings and "weakest 
 ![Revenue by branch](docs/images/02_revenue_by_branch.png)
 ![Branch x category heatmap](docs/images/03_heatmap.png)
 
+## Case study
+
+See [Auditing a live polling platform](docs/case_study_polling_audit.md).
+
 ## Run it yourself
 
 ```bash
