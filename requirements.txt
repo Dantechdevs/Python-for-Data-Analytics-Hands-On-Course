@@ -94,6 +94,7 @@ python-multipart==0.0.34
 pywinpty==3.1.2
 PyYAML==6.0.4
 pyzmq==27.3.0
+qrcode==8.3.1
 referencing==0.37.0
 requests==2.34.2
 rfc3339-validator==0.1.4
